@@ -4,6 +4,7 @@ title: CIBuild
 description: forge's build request (build.fusion-platform.io/v1alpha1) that the forge operator turns into a ConfigMap plus builder Job.
 resource: repo://fusion-forge/api/v1alpha1/cibuild_types.go
 tags: [forge, crd, build]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

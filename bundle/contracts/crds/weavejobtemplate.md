@@ -4,6 +4,7 @@ title: WeaveJobTemplate
 description: Reusable batch-job blueprint (weave.fusion-platform.io/v1alpha1, short name fjt) referenced by Job steps of a WeaveChain.
 resource: repo://fusion-flux/api/v1alpha1/weavejobtemplate_types.go
 tags: [weave, crd, job]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

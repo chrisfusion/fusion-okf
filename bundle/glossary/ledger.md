@@ -3,6 +3,7 @@ type: Glossary Term
 title: Ledger
 description: fusion-wizard's ref-counted record of every upstream object it touches, which makes provisioning idempotent and rollback exact.
 tags: [glossary, wizard]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

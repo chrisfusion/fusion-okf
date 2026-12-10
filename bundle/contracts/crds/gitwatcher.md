@@ -4,6 +4,7 @@ title: GitWatcher
 description: forge resource (build.fusion-platform.io/v1alpha1, short name gw) that polls a git repo and builds whenever the declared version changes.
 resource: repo://fusion-forge/api/v1alpha1/gitwatcher_types.go
 tags: [forge, crd, gitops]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

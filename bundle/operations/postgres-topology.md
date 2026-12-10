@@ -3,6 +3,7 @@ type: Playbook
 title: Postgres topology
 description: forge bundles its own Postgres; index and bff share one server per instance (fusion-index-postgresql, databases fusion_index and fusion_bff); content and weave have no database.
 tags: [operations, postgres, forge, index, bff, content, weave, fleet]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

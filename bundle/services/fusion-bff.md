@@ -4,6 +4,7 @@ title: fusion-bff
 description: Backend for the web GUI - OIDC login with sessions, allowlist, RBAC per route, and a proxy to forge, index, weave, wizard and content.
 resource: repo://fusion-bff
 tags: [bff, auth, rbac, proxy]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:
@@ -23,7 +24,7 @@ The only entry point for human users. [fusion-spectra](/services/fusion-spectra.
 2. **Allowlist** - `ALLOWED_USERS` (`sub` or email); empty = any authenticated user.
 3. **RBAC** - JWT `groups` (leading `/` stripped) → roles → permissions, resolved at login; per-route check on every `/api/*` call. Group→role mappings from `rbac.yaml` (`group_source: jwt`), the DB (`db`) or both; plus direct user→role grants and resource-scoped permissions.[^bff]
 4. **Proxy** - `/api/<svc>/*` → upstream with the prefix stripped, using the BFF's own SA token; identity forwarded as [trusted headers](/contracts/trusted-headers.md).
-5. **Owner groups** - resolved at login, forwarded as `X-User-Groups` (forward-only today; enforcement moves into the services - see the multi-tenancy plan in [fusion-shared](/services/fusion-shared.md)).
+5. **Owner groups** - resolved at login, forwarded as `X-User-Groups` (forward-only; enforcement in the services is the [multi-tenancy initiative](/plans/multi-tenancy/initiative.md)).
 
 # Upstreams
 

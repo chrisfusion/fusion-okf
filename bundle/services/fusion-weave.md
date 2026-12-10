@@ -4,6 +4,7 @@ title: fusion-weave
 description: Kubernetes operator that runs job DAGs, triggered runs, deploy steps and WeaveApps, plus a REST and monitoring API; repo directory is fusion-flux.
 resource: repo://fusion-flux
 tags: [weave, operator, scheduler]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

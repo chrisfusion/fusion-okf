@@ -3,6 +3,7 @@ type: Glossary Term
 title: Deploy step
 description: A WeaveChain step with stepKind Deploy that creates or rolling-updates a long-lived Deployment, Service and Ingress owned by the chain.
 tags: [glossary, weave]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

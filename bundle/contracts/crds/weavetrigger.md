@@ -4,6 +4,7 @@ title: WeaveTrigger
 description: Activation source for a WeaveChain (weave.fusion-platform.io/v1alpha1, short name ft) - OnDemand, Cron, Webhook, BatchCron or Kafka - that creates WeaveRuns.
 resource: repo://fusion-flux/api/v1alpha1/weavetrigger_types.go
 tags: [weave, crd, trigger, scheduling]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

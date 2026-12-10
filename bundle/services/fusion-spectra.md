@@ -4,6 +4,7 @@ title: fusion-spectra
 description: Vue 3 + Quasar web GUI (Module Federation host) with Simple and Expert mode; talks only to fusion-bff.
 resource: repo://fusion-spectra
 tags: [spectra, gui, frontend]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

@@ -4,6 +4,7 @@ title: fusion-content
 description: In-memory content API that polls git repos and serves service changelogs, Diataxis help articles and video metadata.
 resource: repo://fusion-content
 tags: [content, help, changelog]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

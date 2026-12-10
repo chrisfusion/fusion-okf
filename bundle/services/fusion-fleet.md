@@ -4,6 +4,7 @@ title: fusion-fleet
 description: Flux GitOps fleet repo with GitRepository, HelmRelease and Kustomization manifests for every fusion service across all clusters.
 resource: repo://fusion-fleet
 tags: [fleet, flux, gitops, deployment]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

@@ -3,6 +3,7 @@ type: Convention
 title: Kubernetes operators with controller-runtime
 description: forge, weave and wizard operators are built on controller-runtime v0.19.3 and client-go v0.31.0, with probes on /healthz and /readyz and logr/zap logging.
 tags: [forge, weave, wizard, operator, crd]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

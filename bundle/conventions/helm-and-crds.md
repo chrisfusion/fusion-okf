@@ -3,6 +3,7 @@ type: Convention
 title: Helm charts and CRDs
 description: Every service ships its own chart in deployment/; CRDs are generated into config/crd/bases and copied into the chart's crds/, which plain Helm installs but never upgrades.
 tags: [forge, weave, wizard, bff, ext-bff, index, fleet, helm, crd]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

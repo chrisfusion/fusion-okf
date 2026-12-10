@@ -3,6 +3,7 @@ type: Glossary Term
 title: Blueprint
 description: spectra's UI name for weave templates - Step Blueprints are job/service templates, Run Blueprints are chains; Deploy steps are shown as Service.
 tags: [glossary, spectra, weave]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

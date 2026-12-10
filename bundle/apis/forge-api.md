@@ -4,6 +4,7 @@ title: fusion-forge REST API
 description: Build API of fusion-forge - requirements, git and app builds, GitWatcher CRUD and bulk build maintenance under /api/v1, TokenReview auth; no OpenAPI file, the router is the reference.
 resource: repo://fusion-forge/internal/api/router.go
 tags: [forge, api, build]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

@@ -4,6 +4,7 @@ title: fusion-content REST API
 description: Read-only content API - changelog entries, help articles and video metadata from polled git repos under /api/v1, TokenReview auth; no spec file.
 resource: repo://fusion-content/internal/api/router.go
 tags: [content, api, docs]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

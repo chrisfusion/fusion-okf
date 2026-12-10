@@ -3,6 +3,7 @@ type: Contract
 title: WEAVE_* environment variables
 description: Env vars that fusion-weave injects into codeSource containers from the resolved artifact and its metadata.yaml, and that fusion-runner consumes.
 tags: [weave, runner, contract]
+x-fusion-release: "1.0"
 status: stable
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 verified: { by: human:chrisfusion, at: 2026-11-23T12:47:41Z }

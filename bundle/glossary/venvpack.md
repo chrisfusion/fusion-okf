@@ -3,6 +3,7 @@ type: Glossary Term
 title: venvpack
 description: A packed Python virtual environment (.tar.gz with top-level venv/) produced by forge, stored in index and unpacked by the runner.
 tags: [glossary, forge, runner]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

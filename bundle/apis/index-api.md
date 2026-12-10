@@ -4,6 +4,7 @@ title: fusion-index REST API
 description: Artifact registry API - artifacts, semver versions, files, tags, types, retention and admin cleanup under /api/v1; the embedded openapi.yaml is served at /api/openapi.json and /swagger/.
 resource: repo://fusion-index/internal/api/openapi/openapi.yaml
 tags: [index, api, artifacts]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

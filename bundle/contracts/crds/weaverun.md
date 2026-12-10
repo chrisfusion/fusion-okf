@@ -4,6 +4,7 @@ title: WeaveRun
 description: One execution of a WeaveChain (weave.fusion-platform.io/v1alpha1, short name fr) with per-step status, overrides and deploy bookkeeping.
 resource: repo://fusion-flux/api/v1alpha1/weaverun_types.go
 tags: [weave, crd, run]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

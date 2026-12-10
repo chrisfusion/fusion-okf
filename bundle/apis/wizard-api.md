@@ -4,6 +4,7 @@ title: fusion-wizard REST API
 description: Wizard API on port 8083 - list definitions, create/retry/rollback/delete WizardRuns and inspect ledger resources under /api/v1, TokenReview auth with audience fusion-bff; no spec file.
 resource: repo://fusion-wizard/internal/apiserver/router.go
 tags: [wizard, api, provisioning]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

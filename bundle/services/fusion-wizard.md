@@ -4,6 +4,7 @@ title: fusion-wizard
 description: Operator plus REST API that provisions resources across forge, index and weave from declarative wizard definitions, with a ref-counted ledger and rollback.
 resource: repo://fusion-wizard
 tags: [wizard, operator, orchestration]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

@@ -3,6 +3,7 @@ type: Playbook
 title: Deploy matrix for the fusion namespace
 description: How each service is actually deployed into the hand-managed fusion namespace - which ones use Helm, which raw YAML or kubectl set image, and the traps for each.
 tags: [operations, minikube, forge, index, weave, bff, ext-bff, spectra, wizard, content]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

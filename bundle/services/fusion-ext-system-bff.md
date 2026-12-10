@@ -4,6 +4,7 @@ title: fusion-ext-system-bff
 description: Machine-to-machine gateway for CI/CD and third-party systems - oauth2 or API-key auth, RBAC, proxy to fusion-index and a public download endpoint.
 resource: repo://fusion-ext-system-bff
 tags: [ext-bff, auth, proxy]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

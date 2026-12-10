@@ -3,6 +3,7 @@ type: Convention
 title: Changelog, versions and image tags
 description: Each repo keeps a Keep-a-Changelog CHANGELOG.md updated before every commit; a release promotes [Unreleased] and bumps chart, app and image tag to the same semver.
 tags: [forge, index, weave, bff, ext-bff, wizard, content, spectra, shared, release]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

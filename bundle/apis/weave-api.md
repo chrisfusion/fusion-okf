@@ -4,6 +4,7 @@ title: fusion-weave REST API
 description: CRUD over the weave CRDs (job/service templates, chains, apps, triggers, runs, batch/kafka triggers) under /api/v1 plus a read-only /monitor/v1, on port 8082; reference is apidescription.md.
 resource: repo://fusion-flux/apidescription.md
 tags: [weave, api, scheduling]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

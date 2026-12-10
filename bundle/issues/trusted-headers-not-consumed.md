@@ -4,7 +4,8 @@ title: forge and index ignore the X-User-* trusted headers
 description: The BFF forwards X-User-* identity and group headers, but neither fusion-forge nor fusion-index reads them yet, so owner-group isolation is not enforced.
 resource: repo://fusion-shared/docs/multi-tenancy.md
 tags: [forge, index, bff, auth, multi-tenancy]
-resolution: unresolved
+x-fusion-release: "1.0"
+x-fusion-resolution: unresolved
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:
@@ -23,9 +24,9 @@ sources:
 
 Every authenticated user who passes the BFF's route RBAC sees and changes all artifacts and builds, whatever their [owner group](/glossary/owner-group.md).
 
-# Plan
+# Fix
 
-The rollout is described in the multi-tenancy plan in [fusion-shared](/services/fusion-shared.md).[^mt] Read it before touching ownership or these headers.
+The [multi-tenancy initiative](/plans/multi-tenancy/initiative.md) resolves this; canonical text in [fusion-shared](/services/fusion-shared.md).[^mt] Read it before touching ownership or these headers.
 
 [^bff]: fusion-bff CLAUDE.md
 [^forge]: fusion-forge CLAUDE.md

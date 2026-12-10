@@ -3,6 +3,7 @@ type: Glossary Term
 title: Code source
 description: weave's codeSource mechanism - load an index artifact by tag into a pod via the code-loader init container and follow tag moves with rolling restarts.
 tags: [glossary, weave, index]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

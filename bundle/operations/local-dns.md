@@ -3,6 +3,7 @@ type: Playbook
 title: Local DNS for *.fusion.local
 description: A host-side dnsmasq on 127.0.0.1:5353 resolves the *.fusion.local wildcard to the minikube IP via systemd-resolved, self-healing every 60s; only dev.fusion.local stays in /etc/hosts.
 tags: [operations, minikube, dns, spectra, fleet]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

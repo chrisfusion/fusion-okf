@@ -4,6 +4,7 @@ title: fusion-bff REST API
 description: BFF-owned endpoints under /bff (login, userinfo, preferences, presets, system health, admin RBAC and owner groups) plus the /api/<svc>/* proxy; openapi.yaml documents both with x-required-permission.
 resource: repo://fusion-bff/internal/docs/openapi.yaml
 tags: [bff, api, auth, rbac, proxy]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

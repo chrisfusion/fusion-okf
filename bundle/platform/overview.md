@@ -3,9 +3,12 @@ type: Platform Overview
 title: fusion-platform overview
 description: Kubernetes-native platform that builds Python apps and venvs from git, stores them as versioned artifacts and runs them as jobs, DAGs or services.
 tags: [platform, architecture]
+x-fusion-release: "1.0"
 status: stable
-generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
-verified: { by: human:chrisfusion, at: 2026-11-23T12:47:41Z }
+generated: { by: claude-code/opus-5.5, at: 2026-11-23T13:22:47Z }
+verified:
+  - { by: human:chrisfusion, at: 2026-11-23T12:47:41Z }
+  - { by: human:chrisfusion, at: 2026-12-10T12:21:51Z }
 sources:
   - { id: bff, resource: repo://fusion-bff/CLAUDE.md, title: fusion-bff CLAUDE.md }
   - { id: forge, resource: repo://fusion-forge/CLAUDE.md, title: fusion-forge CLAUDE.md }

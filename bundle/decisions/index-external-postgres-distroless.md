@@ -4,6 +4,7 @@ title: fusion-index uses external Postgres and a Debian distroless image
 description: Accepted - index dropped its bundled Bitnami Postgres subchart (0.4.0) for a pre-installed server, and dropped Alpine for distroless Debian (0.6.0) because production can use apt but not apk.
 resource: repo://fusion-index/CHANGELOG.md
 tags: [index, postgres, build, decision]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

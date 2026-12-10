@@ -4,6 +4,7 @@ title: Logging
 description: Go services log through log/slog with LOG_LEVEL/LOG_FORMAT (JSON by default) and a per-request logger from LoggerFromCtx; controller-runtime binaries keep logr/zap.
 resource: repo://fusion-shared/docs/logging_principles.md
 tags: [forge, index, weave, bff, ext-bff, wizard, content, shared, logging]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

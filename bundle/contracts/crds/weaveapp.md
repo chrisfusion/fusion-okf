@@ -4,6 +4,7 @@ title: WeaveApp
 description: Single-resource fast lane (weave.fusion-platform.io/v1alpha1, short name fa) that owns either a service or a set of job entrypoints, without templates, chains or runs.
 resource: repo://fusion-flux/api/v1alpha1/weaveapp_types.go
 tags: [weave, crd, app]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

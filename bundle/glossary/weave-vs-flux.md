@@ -3,6 +3,7 @@ type: Glossary Term
 title: weave vs flux
 description: fusion-weave is the job scheduler, developed in the local directory fusion-flux; "Flux" alone means the FluxCD GitOps tool used by fusion-fleet.
 tags: [glossary, weave, fleet]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

@@ -3,6 +3,7 @@ type: Glossary Term
 title: Build type
 description: forge's three build flavours - requirements build, git build and app build - which differ in input, API and artifact prefix.
 tags: [glossary, forge]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

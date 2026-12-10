@@ -2,6 +2,12 @@
 # Key = bundle-relative directory ("." = bundle root).
 ".":
   title: fusion-platform knowledge bundle
+  description: Cross-repository knowledge about the fusion platform - release 1.0 as it is on main (services, contracts, CRDs, APIs, conventions, operations, known issues) and plans/ for release 2.0. Every page names its release in x-fusion-release.
+  license: GPL-3.0-or-later
+  intro: |
+    Every page names its release in `x-fusion-release`, shown in each listing as `1.0` or `2.0`.
+    Every directory except `plans/` describes the platform as it is: today that is release 1.0 on main, checked against the repositories. Once 2.0 features are implemented, their pages are marked `2.0` and sit next to the 1.0 pages.
+    [plans](plans/index.md) holds intended changes - mostly for [Platform 2.0 (Citadel)](plans/platform-2.0/initiative.md). A plan page is never a statement about the current system. For 2.0 work this bundle wins over the CLAUDE.md files.
 platform:
   title: Platform
   description: What the platform is, how the services fit together and the end-to-end artifact flow.
@@ -28,7 +34,34 @@ operations:
   description: Running the platform locally - minikube, per-service deploys, Postgres, DNS, Gitea and Flux.
 decisions:
   title: Decisions
-  description: Architecture decisions the sources state explicitly, with status (accepted or proposed), context and consequences.
+  description: Implemented architecture decisions with context and consequences. Decisions that are not implemented yet live in their initiative under plans/.
 apis:
   title: REST APIs
   description: One page per service API - base path, auth, route groups and gotchas, linking to the OpenAPI file or router instead of copying it.
+plans:
+  title: Plans
+  description: Intended changes, not current facts - initiatives with their design, decisions, per-repo changes, milestones and tasks, plus single ideas.
+  intro: |
+    Plan pages carry `x-fusion-lifecycle` (idea, proposed, accepted, in-progress, done, rejected, superseded); `status` says whether the page itself was reviewed.
+    When a plan is done, the current-state pages are updated from the code and the plan stays here as history.
+plans/ideas:
+  title: Ideas
+  description: Single ideas that are not an initiative yet - one page each.
+"*/decisions":
+  title: Decisions
+  description: Decisions of this initiative.
+"*/changes":
+  title: Changes per repository
+  description: What the initiative changes in each repository.
+"*/milestones":
+  title: Milestones
+  description: Milestones of this initiative; each lists the changes and tasks it contains.
+"*/tasks":
+  title: Tasks
+  description: Work items with lifecycle, milestone and dependencies.
+plans/multi-tenancy:
+  title: Multi-tenancy (owner groups)
+  description: Owner group per resource, enforced in every service from the scope the BFF forwards. Planned in okf; the original plan in fusion-shared/docs/multi-tenancy.md is the reference.
+plans/platform-2.0:
+  title: Platform 2.0 (Citadel)
+  description: Umbrella for release 2.0, named Citadel - built on 1.0, implemented from this bundle; multi-tenancy is a big part of it.

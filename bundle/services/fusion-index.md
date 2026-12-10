@@ -4,6 +4,7 @@ title: fusion-index
 description: Artifact registry storing namespaced, semver-versioned artifacts with files, configs, mutable tags, types and retention policies.
 resource: repo://fusion-index
 tags: [index, registry, storage]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

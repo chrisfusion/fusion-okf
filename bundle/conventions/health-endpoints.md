@@ -3,6 +3,7 @@ type: Convention
 title: Health endpoints
 description: Two health-path families exist - Quarkus-style /q/health/live|ready for the REST services ported from Quarkus, and /healthz|/readyz for operators and newer APIs.
 tags: [forge, index, content, weave, wizard, bff, ext-bff, health]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

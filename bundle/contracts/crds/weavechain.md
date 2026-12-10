@@ -4,6 +4,7 @@ title: WeaveChain
 description: DAG of Job and Deploy steps (weave.fusion-platform.io/v1alpha1, short name fc) with failure, concurrency, shared-storage and auth settings.
 resource: repo://fusion-flux/api/v1alpha1/weavechain_types.go
 tags: [weave, crd, dag]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

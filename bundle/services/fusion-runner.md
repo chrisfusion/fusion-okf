@@ -4,6 +4,7 @@ title: fusion-runner
 description: Dependency-free Go entrypoint of all runner container images; dispatches on WEAVE_RUNNER_TYPE, unpacks the venvpack and execs the app.
 resource: repo://fusion-runner
 tags: [runner, weave, images]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

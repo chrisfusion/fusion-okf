@@ -3,9 +3,12 @@ type: Contract
 title: Labels, annotations and finalizers
 description: Kubernetes label, annotation and finalizer keys under fusion-platform.io used across forge, weave and wizard, and what each one means.
 tags: [weave, forge, wizard, contract, kubernetes]
+x-fusion-release: "1.0"
 status: stable
-generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
-verified: { by: human:chrisfusion, at: 2026-11-23T12:47:41Z }
+generated: { by: claude-code/opus-5.5, at: 2026-11-23T13:22:47Z }
+verified:
+  - { by: human:chrisfusion, at: 2026-11-23T12:47:41Z }
+  - { by: human:chrisfusion, at: 2026-12-10T12:21:51Z }
 sources:
   - { id: flux, resource: repo://fusion-flux/CLAUDE.md, title: fusion-weave CLAUDE.md }
   - { id: forge, resource: repo://fusion-forge/CLAUDE.md, title: fusion-forge CLAUDE.md }

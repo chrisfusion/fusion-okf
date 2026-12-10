@@ -3,6 +3,7 @@ type: Glossary Term
 title: Simple and Expert mode
 description: spectra's two audiences - common users see wizards and runs, experts with the ui:expert permission see the full Weave, Forge and Index UI.
 tags: [glossary, spectra, bff, rbac]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

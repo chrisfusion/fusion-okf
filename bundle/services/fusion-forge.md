@@ -4,6 +4,7 @@ title: fusion-forge
 description: Async builder of Python venvs and apps via Kubernetes Jobs, with a GitOps watcher that rebuilds when a repo's declared version changes.
 resource: repo://fusion-forge
 tags: [forge, build, operator]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:
@@ -54,7 +55,7 @@ Helm chart `deployment/` (release `fusion-forge`, namespace `fusion`), Flux in [
 
 - Builder images are selected by key (`3.12` / `python3.12`, `3.10` / `python3.10`) from the `fusion-forge-builder-images` ConfigMap; `metadata.yaml` `builderImage` must match a key exactly.
 - `builder/main.go` is built in a throw-away module and cannot import `internal/` - duplicated helpers are intentional.
-- The builder functions are misnamed: `buildFromGit` is the pyproject path, `buildFromApp` the metadata.yaml path (rename planned; `BUILD_TYPE` values `git`/`app` must stay).
+- The builder functions are misnamed: `buildFromGit` is the pyproject path, `buildFromApp` the metadata.yaml path (rename: [idea](/plans/ideas/forge-builder-rename.md); `BUILD_TYPE` values `git`/`app` must stay).
 - Large uploads through Linkerd need `linkerd.opaquePorts: "8080"` on fusion-index; `linkerd.builderInject: disabled` only fixes Job completion.[^forge]
 - Canonical app example: `fusion-testcases/simple_streamlit_template/`.
 

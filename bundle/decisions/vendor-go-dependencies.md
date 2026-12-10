@@ -4,6 +4,7 @@ title: Vendor Go dependencies for offline CI
 description: Accepted - every Go repo commits vendor/ and builds with -mod=vendor, because the CI environment that builds images has no internet access.
 resource: repo://fusion-bff/docs/go-vendoring-blueprint.md
 tags: [forge, index, weave, bff, ext-bff, wizard, content, shared, build, decision]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

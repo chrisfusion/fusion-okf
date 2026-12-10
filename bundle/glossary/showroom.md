@@ -3,6 +3,7 @@ type: Glossary Term
 title: Showroom
 description: Optional demo tour shipped in the fusion-weave chart - Tier 1 self-contained chains, Tier 2 real code-source apps built from fusion-testcases.
 tags: [glossary, weave, demo]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

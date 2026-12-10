@@ -4,6 +4,7 @@ title: WizardRun
 description: One execution of a WizardDefinition (wizard.fusion-platform.io/v1alpha1, short name wrun) with parameters, definition snapshot, desired state and per-step status.
 resource: repo://fusion-wizard/api/v1alpha1/wizardrun_types.go
 tags: [wizard, crd]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

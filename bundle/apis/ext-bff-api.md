@@ -4,6 +4,7 @@ title: fusion-ext-system-bff REST API
 description: Machine-client gateway to fusion-index only - an authenticated /api/index/* proxy (OAuth2 client credentials, API key or open) and a read-only, type-filtered public /api/public/index/*; reference is ENDPOINT.md.
 resource: repo://fusion-ext-system-bff/ENDPOINT.md
 tags: [ext-bff, index, api, auth]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:40:00Z }
 sources:

@@ -3,6 +3,7 @@ type: Playbook
 title: Local minikube cluster
 description: The dev cluster is one minikube with ingress-nginx, Keycloak, Gitea and Flux; images are built into minikube's Docker daemon with fresh semver tags.
 tags: [operations, minikube, forge, index, weave, bff, spectra, wizard, content]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

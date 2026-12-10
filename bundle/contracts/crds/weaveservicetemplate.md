@@ -4,6 +4,7 @@ title: WeaveServiceTemplate
 description: Long-running service blueprint (weave.fusion-platform.io/v1alpha1, short name wst) used by Deploy steps; becomes a Deployment, Service and optional Ingress.
 resource: repo://fusion-flux/api/v1alpha1/weaveservicetemplate_types.go
 tags: [weave, crd, service, deploy]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

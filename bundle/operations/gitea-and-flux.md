@@ -3,6 +3,7 @@ type: Playbook
 title: Gitea mirror and Flux instances
 description: Flux on minikube watches Gitea mirrors of every repo (not the real origin); git push gitea main deploys to fusion-dev-a/b, with chart-version bumps and CRD ownership as the main traps.
 tags: [operations, fleet, flux, gitea, deployment]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:

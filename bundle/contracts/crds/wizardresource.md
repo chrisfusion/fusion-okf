@@ -4,6 +4,7 @@ title: WizardResource
 description: Ledger entry (wizard.fusion-platform.io/v1alpha1, short name wres) for one upstream object in forge, index or weave, ref-counted across wizard runs.
 resource: repo://fusion-wizard/api/v1alpha1/wizardresource_types.go
 tags: [wizard, crd, ledger]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-17T14:30:00Z }
 sources:

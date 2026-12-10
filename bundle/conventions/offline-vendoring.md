@@ -3,6 +3,7 @@ type: Convention
 title: Offline builds and Go vendoring
 description: Every Go repo commits vendor/ and builds with -mod=vendor because the image-building CI has no internet; docker build --network none is the test.
 tags: [forge, index, weave, bff, ext-bff, wizard, content, runner, shared, build]
+x-fusion-release: "1.0"
 status: draft
 generated: { by: claude-code/opus-5.5, at: 2026-11-23T12:30:00Z }
 sources:
